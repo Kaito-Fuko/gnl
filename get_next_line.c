@@ -6,7 +6,7 @@
 /*   By: jhatchi- <jhatchi-@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2023/12/07 12:29:44 by jhatchi-          #+#    #+#             */
-/*   Updated: 2023/12/07 16:02:07 by jhatchi-         ###   ########.fr       */
+/*   Updated: 2023/12/11 12:02:44 by jhatchi-         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -54,16 +54,17 @@ char	*ft_supr_before_n(char *stock)
 		i++;
 	if (stock[i] != '\0')
 		i++;
+	if (ft_strlen(stock) - i == 0)
+	{	
+		free(stock);
+		return (NULL);
+	}
 	temp = malloc((ft_strlen(stock) - i) * 1 + 1);
 	if (!temp)
 		return (NULL);
 	t = 0;
 	while (stock[i])
-	{
-		temp[t] = stock[i];
-		t++;
-		i++;
-	}
+		temp[t++] = stock[i++];
 	temp[t] = '\0';
 	free(stock);
 	return (temp);
@@ -125,7 +126,7 @@ char	*get_next_line(int fd)
 // 	char *gnl;
 // 	fd = open("test.txt", O_RDONLY);
 // 	i = 1;
-// 	while (i < 302)
+// 	while (i < 6)
 // 	{
 // 		gnl = get_next_line(fd);
 // 		printf("%i: %s", i, gnl);
