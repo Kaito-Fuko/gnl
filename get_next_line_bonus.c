@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   get_next_line_bonus.c                              :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: jhatchi- <jhatchi-@student.42.fr>          +#+  +:+       +#+        */
+/*   By: kaito <kaito@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2023/12/07 12:29:44 by jhatchi-          #+#    #+#             */
-/*   Updated: 2023/12/07 16:02:05 by jhatchi-         ###   ########.fr       */
+/*   Updated: 2026/11/23 16:41:19 by kaito            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -120,7 +120,7 @@ char	*get_next_line(int fd)
 // #include <stdio.h>
 // int main()
 // {
-// 	int i;
+// 	int i;		// i is egal to the number of line you have in you file test.txt
 // 	int fd;
 // 	char *gnl;
 // 	fd = open("test.txt", O_RDONLY);
